@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #2f7878;
+    text-align: center;
+
+}
+
+.container {
+    height: 70vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.game{
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    color: chocolate;
+    border: 2px solid #333;
+    border-radius: 1rem;
+    font-size: 10vmin;   
+    background-color: azure;   
+}
+
+
+.reset{
+    padding:1rem ;
+    font-size: 1.25rem;
+    background-color: rgb(15, 142, 151) ;
+    border: none;
+    border-radius: 1rem;
+    border-color: rgb(26, 10, 10);
+    border-style: solid;
+    cursor: pointer;
+    color: #1b0d0d;
+}
+
+.reset:hover {
+    background-color: rgb(22, 79, 84);
+    color: aliceblue;
+}
+
+#msg{
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.msg-container{
+    height: 100vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+    font-weight: bold;
+}
+
+#new-btn{
+    padding:1rem ;
+    font-size: 1.25rem;
+    background-color: rgb(211, 147, 84) ;
+    border: none;
+    border-radius: 1rem;
+    cursor: pointer;
+    color: #333;
+    text-decoration: solid;
+}
+#new-btn:hover {
+    background-color: rgb(255, 167, 84);
+    color: #1b0d0d;
+}
+
+.hide{
+    display: none;
+}
+
